@@ -1,12 +1,14 @@
 import React from 'react';
+import AppRouter from './routes/AppRouter';
 
+// WHY IS APP.JSX SO EMPTY?
+// App.jsx is the root of our component tree, but we delegate all the heavy lifting (routing)
+// to our AppRouter component. This keeps our code incredibly clean and easy to read.
 function App() {
   return (
-    <div className="min-h-screen flex items-center justify-center">
-      <h1 className="text-3xl font-bold text-blue-600">
-        Crypto Compliance Dashboard
-      </h1>
-    </div>
+    // Instead of rendering a single page here, we render the Router.
+    // The Router will look at the URL and decide which page to show!
+    <AppRouter />
   );
 }
 
